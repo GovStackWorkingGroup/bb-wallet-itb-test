@@ -1,0 +1,21 @@
+---
+# Should only include this version's authors 
+authors:
+  - name: Yuliia Kravchenko
+    roles: [Author]
+    urn: govstack:person:yuliia-kravchenko
+  - name: David Higgins
+    roles: [Author]
+    urn: govstack:person:david-higgins
+  - name: Mikael Linden
+    roles: [Author]
+    urn: govstack:person:mikael-linden
+  - name: Ilia Rodin
+    roles: [Contributor, Reviewer]
+    urn: govstack:person:ilia-rodin
+  - name: Ali González-García
+    roles: [Author, Editor]
+    urn: govstack:person:ali-gonzalez-garcia
+  - name: Hendrik Ebbers
+    roles: [Contributor, Reviewer]
+    urn: govstack:person:hendrik-ebbers
